@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOCABUILD – Premium English Vocabulary Builder</title>
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Hubungkan ke File CSS Eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header id="header">
+        <div class="nav-container">
+            <!-- LOGO ANIMASI VIDEO LOOP -->
+            <a href="#" class="logo-video-box">
+                <div class="logo-text-wrapper">
+                    VOCA<span class="build-text">BUILD</span>
+                    <div class="mika-filter-sheet"></div>
+                </div>
+            </a>
+            <div class="menu-toggle" id="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#about" class="nav-link active">About</a></li>
+                <li><a href="#method" class="nav-link">How It Works</a></li>
+                <li><a href="#preview" class="nav-link">Book Preview</a></li>
+                <li><a href="#benefits" class="nav-link">Benefits</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ABOUT PRODUCT (HERO) -->
+    <section id="about">
+        <div class="about-image-wrapper">
+            <div class="main-mockup">
+                <div class="mockup-logo">VB</div>
+                <div class="mockup-content">
+                    <span class="mockup-tag">Active Recall System</span>
+                    <h2>VOCABUILD</h2>
+                    <p>English Vocabulary Builder</p>
+                </div>
+            </div>
+        </div>
+        <div class="about-content">
+            <span class="about-badge">Premium Learning Framework</span>
+            <h1>Master Vocabulary Through Active Recall.</h1>
+            <p>VOCABUILD is an engineered English vocabulary book pairing core linguistics structures with an integrated physical Red Mika Sheet. By hiding answer paths dynamically, it shifts students from passive reading into high-retention active recall processing.</p>
+            
+            <div class="product-meta-tags">
+                <div class="meta-tag"><i class="fa-solid fa-layer-group"></i> Red Mika Sheet Included</div>
+                <div class="meta-tag"><i class="fa-solid fa-graduation-cap"></i> University & Academic Ready</div>
+                <div class="meta-tag"><i class="fa-solid fa-brain"></i> Cognitive Self-Check System</div>
+            </div>
+
+            <div class="about-actions">
+                <a href="#method" class="btn btn-primary">Explore Book <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#preview" class="btn btn-secondary">View Sample Pages</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEARNING METHOD -->
+    <section id="method">
+        <div class="section-header">
+            <h2>The Self-Check Learning Method</h2>
+            <p>Our structured cognitive processing cycle avoids passive skimming and ensures actual semantic memory encoding.</p>
+        </div>
+        <div class="method-grid">
+            <div class="method-card">
+                <div class="method-number">01</div>
+                <div class="method-icon-box"><i class="fa-solid fa-book-open"></i></div>
+                <h3>Read Vocabulary</h3>
+                <p>Isolate and absorb target contextual words along with structural lexical guidance items on the page left-hand spine.</p>
+            </div>
+            <div class="method-card">
+                <div class="method-number">02</div>
+                <div class="method-icon-box"><i class="fa-solid fa-eye-slash"></i></div>
+                <h3>Cover Answers</h3>
+                <p>Deploy the proprietary Red Mika Sheet overlay across the corresponding translation/definition data tracking vector columns.</p>
+            </div>
+            <div class="method-card">
+                <div class="method-number">03</div>
+                <div class="method-icon-box"><i class="fa-solid fa-brain"></i></div>
+                <h3>Recall & Answer</h3>
+                <p>Force the neural pathways to retrieve the semantic definitions entirely from active memory nodes rather than recognition prompts.</p>
+            </div>
+            <div class="method-card">
+                <div class="method-number">04</div>
+                <div class="method-icon-box"><i class="fa-solid fa-square-check"></i></div>
+                <h3>Reveal & Evaluate</h3>
+                <p>Slide the overlay layer systematically downwards to instantly reveal diagnostic performance tracking variables.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW TO USE THE RED MIKA SHEET -->
+    <section id="how-it-works" style="padding-top: 40px; padding-bottom: 40px;">
+        <div class="mika-showcase">
+            <div>
+                <div class="section-header" style="text-align: left; margin-bottom: 35px;">
+                    <h2>Red Mika Sheet Dynamic Interface</h2>
+                    <p>Interact with the simulation timeline tracker nodes below to preview the active filtering interface mechanics.</p>
+                </div>
+                
+                <div class="mika-interactive-container">
+                    <div class="step-progress-bar">
+                        <div class="progress-line" id="progress-line"></div>
+                        <div class="step-node active" onclick="goToMikaStep(1)">1</div>
+                        <div class="step-node" onclick="goToMikaStep(2)">2</div>
+                        <div class="step-node" onclick="goToMikaStep(3)">3</div>
+                        <div class="step-node" onclick="goToMikaStep(4)">4</div>
+                        <div class="step-node" onclick="goToMikaStep(5)">5</div>
+                    </div>
+
+                    <div class="step-card-display" id="mika-step-card">
+                        <h3><span id="step-tag">Step 1</span> <span style="background:none; padding:0; color:white;" id="step-title">Place Sheet</span></h3>
+                        <p id="step-desc">Position the Red Mika Sheet structural overlay securely flush over the primary data output columns.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mika-visualizer step-1" id="mika-visualizer">
+                <div class="visualizer-book-header">
+                    <span>Target Lexicon</span>
+                    <span>Semantic Target</span>
+                </div>
+                <div class="mika-sheet-overlay"></div>
+                <div class="visualizer-row">
+                    <span class="word-col">Acumen</span>
+                    <span class="definition-col">Kecerdikan</span>
+                </div>
+                <div class="visualizer-row">
+                    <span class="word-col">Cognitive</span>
+                    <span class="definition-col">Kognitif</span>
+                </div>
+                <div class="visualizer-row">
+                    <span class="word-col">Retention</span>
+                    <span class="definition-col">Ingatan</span>
+                </div>
+                <div class="visualizer-row">
+                    <span class="word-col">Framework</span>
+                    <span class="definition-col">Kerangka Kerja</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOK PREVIEW (SLIDER) -->
+    <section id="preview">
+        <div class="section-header">
+            <h2>Inside VOCABUILD</h2>
+            <p>Every single layer structural layout layout archetype is precision-calibrated for maximum spatial retention workflows.</p>
+        </div>
+        
+        <div class="slider-wrapper">
+            <button class="slider-btn slider-btn-prev" id="prev-slide"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="slider-btn slider-btn-next" id="next-slide"><i class="fa-solid fa-chevron-right"></i></button>
+            
+            <div class="preview-slider" id="preview-slider">
+                <div class="slide">
+                    <div class="slide-content-mock">
+                        <i class="fa-solid fa-spell-check"></i>
+                        <h3>Vocabulary Architecture Layout</h3>
+                        <p>Optimized dual-column spatial orientation mapping targets. Words occupy standard visual grids directly parallel with color-masked analytical definition targets.</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide-content-mock">
+                        <i class="fa-solid fa-pen-to-square"></i>
+                        <h3>Syntactic Exercise Engines</h3>
+                        <p>High-yield testing scenarios including targeted gap-filling, immediate contextual sentence assembly exercises, and structural output production units.</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide-content-mock">
+                        <i class="fa-solid fa-quote-left"></i>
+                        <h3>Sentence Practice Blueprints</h3>
+                        <p>Real-world practical usage samples isolating modern corporate, cross-functional academic, and technical professional environments logic frameworks.</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide-content-mock">
+                        <i class="fa-solid fa-stopwatch"></i>
+                        <h3>Sub-Unit Mini Quizzes</h3>
+                        <p>Time-blocked diagnostic sprint matrices allowing students to test long-term retention benchmarks under standardized cognitive retrieval constraints.</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide-content-mock">
+                        <i class="fa-solid fa-arrows-spin"></i>
+                        <h3>Cumulative Review Matrices</h3>
+                        <p>Iterative spaced-repetition layout schedules structured seamlessly back into standard page layouts to ensure historical memory paths stay active.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-dots" id="slider-dots"></div>
+        </div>
+    </section>
+
+    <!-- WHY THIS BOOK WORKS -->
+    <section id="benefits">
+        <div class="section-header">
+            <h2>Why This Framework Works</h2>
+            <p>Engineered directly around modern scientific evidence processing paradigms regarding memory retention mechanics.</p>
+        </div>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon"><i class="fa-solid fa-chart-line"></i></div>
+                <div class="benefit-info">
+                    <h3>Improves Retention Scales</h3>
+                    <p>Active tactile engagement targets neural path formation rates up to 3x standard text recognition reading processes.</p>
+                </div>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon"><i class="fa-solid fa-user-check"></i></div>
+                <div class="benefit-info">
+                    <h3>Encourages Independence</h3>
+                    <p>Enables self-contained personal flashcard ecosystems entirely inside a physical book layout frame variable.</p>
+                </div>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon"><i class="fa-solid fa-bolt"></i></div>
+                <div class="benefit-info">
+                    <h3>Pure Active Recall Learning</h3>
+                    <p>Forces direct context production mechanics instead of lazy eye tracking pattern habits.</p>
+                </div>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+                <div class="benefit-info">
+                    <h3>Instant Self-Evaluation</h3>
+                    <p>Provides zero latency immediate error tracking feedback confirmation parameters directly down the page axis column.</p>
+                </div>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon"><i class="fa-solid fa-bullseye"></i></div>
+                <div class="benefit-info">
+                    <h3>Amplifies Visual Focus</h3>
+                    <p>Physically masks ambient background grid clutter to force target structural isolate optimization variables.</p>
+                </div>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon"><i class="fa-solid fa-gamepad"></i></div>
+                <div class="benefit-info">
+                    <h3>Tactile Gamification Loop</h3>
+                    <p>Transforms raw dictionary study into a clean, physical interactive looping engagement pattern.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT SPECIFICATIONS -->
+    <section id="specs">
+        <div class="specs-container">
+            <div>
+                <div class="section-header" style="text-align: left; margin-bottom: 40px;">
+                    <h2>Technical Architecture Specifications</h2>
+                    <p>Premium tactile build quality intended for long-term everyday usage durability profiles.</p>
+                </div>
+                <div class="specs-grid">
+                    <div class="spec-card">
+                        <label>Dimensions</label>
+                        <p>Standard ISO A5 (148mm x 210mm)</p>
+                    </div>
+                    <div class="spec-card">
+                        <label>Volume Scale</label>
+                        <p>240 High-Density Density Pages</p>
+                    </div>
+                    <div class="spec-card">
+                        <label>Interior stock Paper</label>
+                        <p>100 GSM Premium Off-White Paper</p>
+                    </div>
+                    <div class="spec-card">
+                        <label>Mika Shield Matrix</label>
+                        <p>0.5mm Calibrated Scratch-Resistant PVC</p>
+                    </div>
+                    <div class="spec-card">
+                        <label>Target Age Group</label>
+                        <p>Ages 15 to University Post-Grad</p>
+                    </div>
+                    <div class="spec-card">
+                        <label>CEFR Proficiency</label>
+                        <p>Levels A2 Intermediate up to C1 Expert</p>
+                    </div>
+                </div>
+            </div>
+            <div class="qr-showcase-card">
+                <div class="qr-mockup">
+                    <i class="fa-solid fa-qrcode"></i>
+                </div>
+                <h3>Integrated Audio Support</h3>
+                <p>Every layout grid includes specialized crisp QR matrix entry configurations linking out directly to native high-fidelity audio phonetic voice-overs.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials">
+        <div class="section-header">
+            <h2>Evaluated By Educators</h2>
+            <p>See how our pedagogical approach performs across real modern target classroom metrics.</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <p class="testimonial-text">"The removal of answer tracking visibility transforms daily study routines entirely. Students show immediate increases in lexical conversion speeds during assessment timelines."</p>
+                <div class="profile-box">
+                    <div class="profile-img-mock">AM</div>
+                    <div class="profile-info">
+                        <h4>Agus Mahendra</h4>
+                        <span>Senior Applied Linguistics Instructor</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Using the Mika Sheet system makes self-testing incredibly fast. I don't waste hours creating flashcards anymore; it's all built smoothly straight into the book."</p>
+                <div class="profile-box">
+                    <div class="profile-img-mock">S</div>
+                    <div class="profile-info">
+                        <h4>Siti R.</h4>
+                        <span>Undergraduate English Major Student</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <div class="section-header">
+            <h2>Frequently Asked Questions</h2>
+            <p>Clear, direct architectural explanations detailing product deployment functions.</p>
+        </div>
+        <div class="faq-max-width">
+            <div class="faq-item">
+                <button class="faq-trigger">
+                    <span>What is the Red Mika Sheet?</span>
+                    <div class="faq-icon-state"><i class="fa-solid fa-chevron-down"></i></div>
+                </button>
+                <div class="faq-content">
+                    <p>It is a custom-calibrated optical red filter layer built from flexible, heavy-grade PVC. When aligned correctly over our specialized red-ink data columns, it absorbs specific visual wavelengths to make the text completely invisible to the human eye, facilitating active recall.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-trigger">
+                    <span>How does it work?</span>
+                    <div class="faq-icon-state"><i class="fa-solid fa-chevron-down"></i></div>
+                </button>
+                <div class="faq-content">
+                    <p>The layout prints answers using a specialized chromatic spectrum profile. When the transparent Red Mika sheet overlays this print block area, it filters out secondary light return, leaving a completely blank field until shifted away.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="contact-container">
+            <div class="contact-info-panel">
+                <div>
+                    <h3>Let's Connect</h3>
+                    <p>Have inquiries regarding academic bulk integration requests or research validation evaluations? Drop a transmission message line here.</p>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Form successfully submitted data metrics.');">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" class="form-control" placeholder="E.g., Dr. Raden Anwar" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Institutional Email</label>
+                    <input type="email" id="email" class="form-control" placeholder="username@university.ac.id" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message Payload</label>
+                    <textarea id="message" class="form-control" rows="5" placeholder="Outline your tracking query goals here..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 VOCABUILD Product Showcase. Engineered for Academic Final Examination Purposes. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Hubungkan ke File JavaScript Eksternal -->
+    <script src="script.js"></script>
+</body>
+</html>
